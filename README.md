@@ -1,8 +1,36 @@
-My main development project currently uses object-oriented programming,
-interfaces with defaults to streamline code layout, database access,
-a login system that saves data in a database, various payment methods for the customer to choose from,
-a customer system (product purchase) designed for compact code, including only what the customer will use,
-delivery methods for the company to internally choose what to use, considering vehicle wear and tear and fuel consumption for company profit management,
-5 product sections each with their own particularities, and products saved in the database.
+# Big Seller API
 
-Still under development
+Backend system for sales and product management.
+
+## 🚀 Technologies
+
+* Java
+* Object-Oriented Programming (OOP)
+* Database integration (JDBC / JPA)
+* SQL
+
+## 📦 Features
+
+* User login system with database storage
+* Product management (5 categories with specific rules)
+* Customer purchase system
+* Multiple payment methods
+* Delivery system with cost optimization (fuel + vehicle wear)
+* Data persistence in database
+
+## 🧠 Concepts Applied
+
+* Object-Oriented Programming
+* Interfaces with default methods
+* Separation of responsibilities
+* Business logic focused on efficiency
+
+## ▶️ How to Run
+
+1. Clone the repository
+2. Configure the database
+3. Run the application
+
+## 📌 Status
+
+🚧 Still under development
